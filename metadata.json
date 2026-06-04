@@ -1,0 +1,6 @@
+{
+  "name": "TOXIK Audio",
+  "description": "Standard premium e-commerce website for TOXIK Audio high-end headphones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
