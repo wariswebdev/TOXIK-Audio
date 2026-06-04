@@ -1,0 +1,6 @@
+{
+  "name": "TOXIK",
+  "description": "A high-end cyberpunk gear terminal and interactive shop featuring the Venom-X futuristic audio headset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
